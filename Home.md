@@ -1,3 +1,5 @@
+# 페이지 상세 설명
+
 # 1) 홈
 **🎨 splash**
 - 🔗 URL : [https://susumarket.shop/](https://susumarket.shop/)
