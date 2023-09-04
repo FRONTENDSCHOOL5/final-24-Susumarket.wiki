@@ -99,6 +99,23 @@
 <br>
 <br>
 
+#### 🎨 404 페이지
+- 🔗 URL : [https://susumarket.shop/404](https://susumarket.shop/404)
+- react-router-dom를 통해 일치하는 경로가 없다면 404 페이지가 나오도록 구현하였습니다.
+
+<br>
+<br>
+<div align="center">
+
+|404 페이지|
+|:---:|
+|<img src="https://user-images.githubusercontent.com/87430624/249319320-6686e278-729c-4441-b572-7bd0ddeb4b43.gif" width="300" />|
+
+</div>
+<br>
+<br>
+
+## 2) 채팅
 #### 🎨 채팅 페이지
 - 🔗 URL : [https://susumarket.shop/chatList](https://susumarket.shop/chatList)
 - 현재 대화가 진행 중인 채팅 목록이 표시됩니다.
@@ -117,7 +134,7 @@
 <br>
 <br>
 
-## 2) 게시글
+## 3) 게시글
 #### 🎨 게시글 작성 페이지
 - 🔗 URL : [https://susumarket.shop/post/upload](https://susumarket.shop/post/upload)
 - 게시글을 작성할 수 있는 페이지입니다. 하단 메뉴바에서 +게시물작성 버튼을 클릭하면 이동합니다.
@@ -204,7 +221,7 @@
 <br>
 
 
-## 3) 프로필
+## 4) 프로필
 #### 🎨 마이 프로필 페이지
 - 🔗 URL : [https://susumarket.shop/profile](https://susumarket.shop/profile)
 - 현재 접속중인 계정의 프로필을 보거나 다른 사용자의 프로필을 볼 수 있는 페이지입니다.
@@ -275,7 +292,7 @@
 <br>
 <br>
 
-## 4) 판매 상품
+## 5) 판매 상품
 
 #### 🎨 상품 등록 페이지
 - 🔗 URL : [https://susumarket.shop/product/upload](https://susumarket.shop/product/upload)
@@ -338,7 +355,7 @@
 <br>
 <br>
 
-## 5) 캔버스
+## 6) 캔버스
 #### 🎨 캔버스 페이지
 - 🔗 URL : [http://susumarket.shop/drawing](http://susumarket.shop/drawing)
 - 사용자가 그림판 처럼 그림을 그릴 수 있는 페이지입니다.
