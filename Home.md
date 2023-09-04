@@ -197,7 +197,7 @@
 
 |게시글 수정|게시글 삭제|게시글 신고|
 |:---:|:---:|:---:|
-|<img src="https://user-images.githubusercontent.com/87430624/249319369-e681b315-3d8e-455b-902f-03a85fc2c86b.gif" alt="게시글 수정" width="280" />|<img src="https://user-images.githubusercontent.com/87430624/249319358-dafecbbe-5831-4d28-9f3b-a7eb9f160773.gif" width="280" />|<img src="https://user-images.githubusercontent.com/87430624/249319402-34811ede-f741-4b54-99b1-1a5f16b087f8.gif" alt="게시글 신고" width="280" />
+|<img src="https://user-images.githubusercontent.com/87430624/249319369-e681b315-3d8e-455b-902f-03a85fc2c86b.gif" alt="게시글 수정" width="260" />|<img src="https://user-images.githubusercontent.com/87430624/249319358-dafecbbe-5831-4d28-9f3b-a7eb9f160773.gif" width="260" />|<img src="https://user-images.githubusercontent.com/87430624/249319402-34811ede-f741-4b54-99b1-1a5f16b087f8.gif" alt="게시글 신고" width="260" />
 
 </div>
 <br>
