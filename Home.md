@@ -179,23 +179,6 @@
 <br>
 <br>
 
-#### 🎨 게시글 댓글 기능
-- 게시글 상세 페이지에서 댓글을 작성할 수 있습니다.
-- 댓글의 더보기 버튼 클릭 시 모달창이 열리며 댓글 작성자라면 모달창 메뉴의 삭제 메뉴를 활성화 하고, 댓글 작성자가 아니라면 신고 메뉴를 활성화 합니다.
-
-<br>
-<br>
-<div align="center">
-
-|댓글 기능|
-|:---:|
-|<img src="https://github.com/NamJongtae/susumarket-deploy/assets/113427991/a71f6209-6fe5-4c18-86f8-c14b3595bd3d" alt="댓글 기능" width="300" />|
-
-</div>
-<br>
-<br>
-
-
 #### 🎨 게시글 수정, 신고, 삭제
 - 🔗 URL : [https://susumarket.shop/post/649cf00bb2cb205663bf33ff/edit](https://susumarket.shop/post/649cf00bb2cb205663bf33ff/edit)
 - 게시글을 수정할 수 있는 페이지입니다. 
@@ -214,12 +197,27 @@
 
 |게시글 수정|게시글 삭제|게시글 신고|
 |:---:|:---:|:---:|
-|<img src="https://user-images.githubusercontent.com/87430624/249319369-e681b315-3d8e-455b-902f-03a85fc2c86b.gif" alt="게시글 수정" width="300" />|<img src="https://user-images.githubusercontent.com/87430624/249319358-dafecbbe-5831-4d28-9f3b-a7eb9f160773.gif" width="300" />|<img src="https://user-images.githubusercontent.com/87430624/249319402-34811ede-f741-4b54-99b1-1a5f16b087f8.gif" alt="게시글 신고" width="300" />
+|<img src="https://user-images.githubusercontent.com/87430624/249319369-e681b315-3d8e-455b-902f-03a85fc2c86b.gif" alt="게시글 수정" width="280" />|<img src="https://user-images.githubusercontent.com/87430624/249319358-dafecbbe-5831-4d28-9f3b-a7eb9f160773.gif" width="280" />|<img src="https://user-images.githubusercontent.com/87430624/249319402-34811ede-f741-4b54-99b1-1a5f16b087f8.gif" alt="게시글 신고" width="280" />
 
 </div>
 <br>
 <br>
 
+#### 🎨 게시글 댓글 기능
+- 게시글 상세 페이지에서 댓글을 작성할 수 있습니다.
+- 댓글의 더보기 버튼 클릭 시 모달창이 열리며 댓글 작성자라면 모달창 메뉴의 삭제 메뉴를 활성화 하고, 댓글 작성자가 아니라면 신고 메뉴를 활성화 합니다.
+
+<br>
+<br>
+<div align="center">
+
+|댓글 기능|
+|:---:|
+|<img src="https://github.com/NamJongtae/susumarket-deploy/assets/113427991/a71f6209-6fe5-4c18-86f8-c14b3595bd3d" alt="댓글 기능" width="300" />|
+
+</div>
+<br>
+<br>
 
 ## 4) 프로필
 #### 🎨 마이 프로필 페이지
@@ -250,25 +248,6 @@
 <br>
 <br>
 
-#### 🎨 팔로워 페이지, 팔로잉 페이지
-- 🔗 URL : [https://susumarket.shop/profile/susu_test/followers](https://susumarket.shop/profile/susu_test/followers)
-, [https://susumarket.shop/profile/susu_test/following](https://susumarket.shop/profile/susu_test/following)
-- 사용자 프로필 페이지에서 팔로워 및 팔로잉 수를 클릭하면 나타나는 페이지입니다.
-- 목록은 사용자 프로필 사진, 이름, 계정 ID, 팔로우(또는 취소)버튼으로 구성됩니다.
-- 내가 팔로우 한 사용자일 경우 취소 버튼이, 내가 팔로우 하지 않은 사용자일 경우에는 팔로우 버튼이 표시됩니다.
-
-<br>
-<br>
-<div align="center">
-
-|팔로워, 팔로잉 페이지|
-|:---:|
-|<img src= "https://user-images.githubusercontent.com/87430624/249319422-38a0c159-2dcb-43f3-bf98-1ca0aff1ea5f.gif" alt="팔로우페이지" width="300">|
-
-</div>
-<br>
-<br>
-
 #### 🎨 프로필 수정 페이지
 - 🔗 URL : [http://susumarket.shop/profile/myinfo/edit](http://susumarket.shop/profile/myinfo/edit)
 - 사용자의 프로필을 수정하는 페이지입니다.
@@ -287,6 +266,25 @@
 |프로필 수정 페이지|
 |:---:|
 |<img src="https://user-images.githubusercontent.com/87430624/249322193-b6881f77-f41b-4c55-8ed3-c27e22ffbd05.gif" width="300" />|
+
+</div>
+<br>
+<br>
+
+#### 🎨 팔로워 페이지, 팔로잉 페이지
+- 🔗 URL : [https://susumarket.shop/profile/susu_test/followers](https://susumarket.shop/profile/susu_test/followers)
+, [https://susumarket.shop/profile/susu_test/following](https://susumarket.shop/profile/susu_test/following)
+- 사용자 프로필 페이지에서 팔로워 및 팔로잉 수를 클릭하면 나타나는 페이지입니다.
+- 목록은 사용자 프로필 사진, 이름, 계정 ID, 팔로우(또는 취소)버튼으로 구성됩니다.
+- 내가 팔로우 한 사용자일 경우 취소 버튼이, 내가 팔로우 하지 않은 사용자일 경우에는 팔로우 버튼이 표시됩니다.
+
+<br>
+<br>
+<div align="center">
+
+|팔로워, 팔로잉 페이지|
+|:---:|
+|<img src= "https://user-images.githubusercontent.com/87430624/249319422-38a0c159-2dcb-43f3-bf98-1ca0aff1ea5f.gif" alt="팔로우 페이지" width="300">|
 
 </div>
 <br>
@@ -350,6 +348,23 @@
 |상품 삭제 페이지|
 |:---:|
 |<img src="https://user-images.githubusercontent.com/87430624/249319410-014593a9-5c4c-4788-8e91-862b500d7d5c.gif" alt="검색 이미지" width="300">|
+
+</div>
+<br>
+<br>
+
+#### 🎨상품 상세 페이지
+- 🔗 URL : [https://susumarket.shop/product/64ae4c10b2cb205663f8f67b(https://susumarket.shop/product/64ae4c10b2cb205663f8f67b)
+- 상품의 상세 정보(상품의 가격, 상품 설명, 상품제목) 나타내는 페이지입니다.
+- 채팅하기 버튼을 누르면 채팅 페이지로 이동됩니다.
+
+<br>
+<br>
+<div align="center">
+
+|상품 상세 페이지|
+|:---:|
+|<img src="https://user-images.githubusercontent.com/47853679/249486421-2864df7d-a0d0-467a-a5a2-cbf1040bb914.gif" alt="상품 상세 페이지" width="300">|
 
 </div>
 <br>
